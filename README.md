@@ -1,6 +1,8 @@
 # CivicLens AI ⚡
 ### AI-Assisted Citizen Grievance Intelligence & Resolution Platform (Theme: Digital Governance — DG-01)
 
+An AI-powered platform for reporting civic issues through text, images, and location. It categorizes complaints, detects duplicates, prioritizes urgency, and assigns departments. Authorities can track, manage, and resolve grievances through a centralized dashboard.
+
 Inspired by Palantir Foundry, Linear, and Vercel UI, **CivicLens AI** transforms civic issue resolution from clunky bureaucracy into a futuristic, real-time Smart City Command Center.
 
 ---
@@ -65,5 +67,4 @@ export const APP_CONFIG = {
   duplicateRadiusMeters: 500,
   // ...
 };
-```
 ```
